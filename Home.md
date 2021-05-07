@@ -36,3 +36,6 @@ Now further developed by MetriCfan (2020-2021)
 * /bingo setup - setup a game of Bingo
 * /bingo end - end a game of Bingo, necessary before starting a new game
 * /bingo start - start the currently set up game
+
+**Discord server**
+https://discord.gg/NNJACvmS
