@@ -24,15 +24,15 @@ Now further developed by MetriCfan (2020-2021).
 * use Ruined Portals for netherrack (nether bricks), obsidian, crying obsidian, gold, fire charges etc.
 
 **Commands Help**
-/bingo help - shows the help menu
-/bingo join - join a game of Bingo
-/bingo leave - leave a game of Bingo
-/bingo see - see the bingo card from another player
-/bingo up - get an elevated view of the surroundings
-/bingo ctop - clear the top row of your inventory
-/bingo returncard - return your bingo card if lost or moved from your inventory
+> /bingo help - shows the help menu
+> /bingo join - join a game of Bingo
+> /bingo leave - leave a game of Bingo
+> /bingo see - see the bingo card from another player
+> /bingo up - get an elevated view of the surroundings
+> /bingo ctop - clear the top row of your inventory
+> /bingo returncard - return your bingo card if lost or moved from your inventory
 
-admin commands:
-/bingo setup - setup a game of Bingo
-/bingo end - end a game of Bingo, necessary before starting a new game
-/bingo start - start the currently set up game
+**admin commands:**
+> /bingo setup - setup a game of Bingo
+> /bingo end - end a game of Bingo, necessary before starting a new game
+> /bingo start - start the currently set up game
