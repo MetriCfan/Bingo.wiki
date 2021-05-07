@@ -8,3 +8,17 @@ Now further developed by MetriCfan (2020-2021).
 **Card modes:** simple selects items from one long list, advanced selects items from multiple lists with minimum and maximum takes from those lists, if 25 items is not reached a final makeup list which is also required fills the card out
 
 **Options:** Many options are available in the configuration file, best understood by reading through it.
+
+**Tips:**
+
+* if you find an enchanted golden apple eat it to be recognised as a regular golden apple
+* if setting used in the config file witch drops have been altered to (redstone x 4, generic potion, glass bottle, glowstone dust x 4, spider eye, sugar & gunpowder)
+* if setting used in the config file donkey & llama drops have been altered to saddle and leather x 2
+* if setting used in the config file use the wandering trader option to get hard to find saplings, flowers, ice variants, plants, seeds, pumpkins, glowstone etc.
+
+* make sure allow-flight is true in server properties file
+* use a datapack to increase dungeons - I found setting the number to 32 was suffice to include dungeon items (see monster_room.json example below)
+
+* use Ocean Ruins to acquire spruce planks, dark oak planks, prismarine, obsidian, stone brick variants, sea lanterns, treasure maps and mossy cobblestone etc.
+* use Shipwrecks to acquire emeralds, jungle planks, dark oak planks, carrots, potatoes, pumpkins, iron, lapis, suspicious stews, treasure maps etc.
+* use Ruined Portals for netherrack (nether bricks), obsidian, crying obsidian, gold, fire charges etc.
