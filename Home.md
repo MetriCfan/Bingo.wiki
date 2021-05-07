@@ -14,7 +14,7 @@ Now further developed by MetriCfan (2020-2021).
 * if you find an enchanted golden apple eat it to be recognised as a regular golden apple
 * if setting used in the config file witch drops have been altered to (redstone x 4, generic potion, glass bottle, glowstone dust x 4, spider eye, sugar & gunpowder)
 * if setting used in the config file donkey & llama drops have been altered to saddle and leather x 2
-* if setting used in the config file use the wandering trader option to get hard to find saplings, flowers, ice variants, plants, seeds, pumpkins, glowstone etc.
+* if setting used in the config file use the wandering trader option to get hard to find saplings, flowers, ice variants, plants, seeds, pumpkins, glowstone etc. (NOTE: ONLY SPAWNS IF YOU TRADE FOR AN ITEM ON THE CARD)
 
 * make sure allow-flight is true in server properties file
 * use a datapack to increase dungeons - I found setting the number to 32 was suffice to include dungeon items (see monster_room.json example below)
