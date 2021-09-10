@@ -1,27 +1,94 @@
-**Bingo for Minecraft 1.16.5**
+**Bingo for Minecraft 1.17.1**
 
 This was originally created by PluginRequest.com (without further support) then completely rewritten & developed by St3fan[NL] (www.st3fannl.nl).
 Now further developed by MetriCfan (2020-2021)
 
 **Game modes:** blackout (clear all 25 items), normal (5 in a row or column), random (mandatory row or column chosen for all players)
 
-**Card modes:** simple selects items from one long list, advanced selects items from up to 18 separate lists with minimum and maximum takes from those lists, if 25 items is not reached a final makeup list which is also required fills the card out. Peruse the items.yml file for more info
+**Card modes:** simple selects items from one long list, advanced selects items from up to 25 separate lists with minimum and maximum takes from those lists, if 25 items is not reached a final makeup list which is also required fills the card out. Peruse the items.yml file for more info
 
 **Options:** Many options are available in the configuration file, best understood by reading through it
 
-**Tips:**
+**Tips:**make sure allow-flight is true in server properties file
+potion buffs, gifted tools and armour, prevented fall damage and trident protection are all turned on by default in the configuration file
+custom mechanics involving bees are turned on by default in the configuration file
+these settings can be turned off for the hardnosed minecrafter
 
-* if you find an enchanted golden apple eat it to be recognised as a regular golden apple
-* if setting used in the config file witch drops have been altered to (redstone x 4, generic potion, glass bottle, glowstone dust x 4, spider eye, sugar & gunpowder)
-* if setting used in the config file donkey & llama drops have been altered to saddle and leather x 2
-* if setting used in the config file use the wandering trader option to get hard to find saplings, flowers, ice variants, plants, seeds, pumpkins, glowstone etc. (NOTE: ONLY SPAWNS IF YOU TRADE FOR AN ITEM ON THE CARD)
+a bingo datapack has been created and is available for download:
+download here:
+https://download1320.mediafire.com/zc7shis5es6g/y2shfdcvbvn3maj/Bingo+datapack.zip
+biome generation has been restricted to bingocentric biomes only
+the occurrence of dungeons has been greatly increased
+regular and mesa mineshafts have been removed
 
-* make sure allow-flight is true in server properties file
-* use a datapack to increase dungeons - I found setting the number to 32 was suffice to include dungeon items (edit monster_room.json)
+many loot tables have been altered:
+granite, diorite and andesite all drop cobblestone when mined
+chickens have a chance to drop eggs
+llamas and donkeys have a chance to drop saddles
+witch drops are skewed towards glowstone and redstone
 
-* use Ocean Ruins to acquire spruce planks, dark oak planks, prismarine, obsidian, stone brick variants, sea lanterns, treasure maps and mossy cobblestone etc.
-* use Shipwrecks to acquire emeralds, jungle planks, dark oak planks, carrots, potatoes, pumpkins, iron, lapis, suspicious stews, treasure maps etc.
-* use Ruined Portals for netherrack (nether bricks), obsidian, crying obsidian, gold, fire charges etc.
+the following chest loot tables have been altered:
+  buried treasure:
+  increased chance of diamonds and prismarine crystals
+  replaced salmon and cod with emeralds
+
+  desert pyramid:
+  reduce spider eye, rotten flesh and bone chance
+  to increase enchanted book, diamond and saddle chance
+
+  pillager outpost:
+  reduce chance of arrow, string, iron ingot and tripwire hook
+  to increase enchanted book and experience bottle chance
+  increased min rolls to 3, max rolls to 4 on those items
+
+  ruined portal:
+  reduced all tools and armour chance
+  to increase glistering melon, clock and golden carrot chance
+  increased min rolls to 8, max rolls to 12
+
+  shipwreck supply:
+  reduce paper, wheat, gunpowder, rotten flesh and coal chance
+  reduce bamboo, boots and helmet chance
+  to increase moss block, poisonous potato and pumpkin chance
+  increased min rolls to 12, max rolls to 16
+
+  shipwreck treasure:
+  reduced iron chance to increase all other items chances
+  increased min rolls to 4, max rolls to 8 on those items
+
+  dungeon:
+  increased rolls for treasure and regular items
+  reduce golden horse armor chance
+  to increase enchanted book chance
+
+  underwater ruins large:
+  reduce fishing rod & treasure map chance
+  to increase enchanted book chance
+  swap gold nugget and emerald chances
+  increased treasure rolls to 3
+
+  underwater ruins small:
+  reduce rotten flesh and coal chance
+  to increase emerald chance
+
+  weaponsmith chests:
+  increased min rolls to 8, max rolls to 12
+  reduce apple and bread chance
+  reduce sapling, boots and helmet chance
+  to increase iron horse armor, diamond and saddle chance
+
+  desert village house:
+  replace cactus with carrots
+
+  savanna village house:
+  replace wheat seeds with potatoes
+
+  snowy village house:
+  replace snowball with carrots
+
+  taiga village house:
+  replace spruce log with carrots
+
 
 **Commands Help**
 * /bingo help - shows the help menu
@@ -31,6 +98,7 @@ Now further developed by MetriCfan (2020-2021)
 * /bingo up - get an elevated view of the surroundings
 * /bingo ctop - clear the top row of your inventory
 * /bingo returncard - return your bingo card if lost or moved from your inventory
+* /bingo team [teamcolour]- join a team
 
 **admin commands:**
 * /bingo setup - setup a game of Bingo
